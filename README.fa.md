@@ -3,7 +3,10 @@
 # جلسه مثنوی‌خوانی
 ### از یک نیاز واقعی در جمع ما تا یک وب‌سایت کارآمد، با هوش مصنوعی به‌عنوان شریک توسعه
 
-**نشانی سایت:** https://masnavi-session.masnavi.workers.dev · **English version:** [README.md](README.md)
+**نشانی سایت:** https://masnavi-session.masnavi.workers.dev
+
+
+· **English version:** [README.md](README.md)
 
 ---
 
